@@ -39,6 +39,9 @@ module "naming" {
 resource "azurerm_resource_group" "this" {
   location = "australiaeast"
   name     = module.naming.resource_group.name_unique
+  tags = {
+    yor_trace = "45b65f5d-0d14-4d7a-97fb-9aa3fe5d545a"
+  }
 }
 
 # This is the module call
